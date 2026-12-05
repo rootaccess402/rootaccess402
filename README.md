@@ -84,12 +84,12 @@ Access granted. Welcome to the shadows.
 
 ## `> neofetch --github`
 
-<img src="https://github-profile-trophy.vercel.app/?username=rootaccess402&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="trophies" />
+<img width="100%" src="https://raw.githubusercontent.com/rootaccess402/rootaccess402/main/github-metrics.svg" alt="terminal metrics" />
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rootaccess402&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&icon_color=7D4698&ring_color=00FF41&include_all_commits=true&count_private=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rootaccess402&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&langs_count=8" alt="langs" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rootaccess402&theme=github_dark" alt="most commit language" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rootaccess402&theme=github_dark" alt="repos per language" />
 
 <br/>
 
@@ -97,13 +97,11 @@ Access granted. Welcome to the shadows.
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rootaccess402&bg_color=0D1117&color=00FF41&line=7D4698&point=00FF41&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="activity graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rootaccess402&theme=github_dark" alt="profile details" />
 
 </div>
 
 ---
-
-<div align="center">
 
 ## `> ./connect.sh --social`
 
