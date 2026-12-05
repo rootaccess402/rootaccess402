@@ -49,7 +49,7 @@ root_._access
 
 └─$ sudo access --grant
 [sudo] password for root: ********
-Access granted. Welcome to the shadows. 👁
+Access granted. Welcome to the shadows.
 ```
 
 ---
