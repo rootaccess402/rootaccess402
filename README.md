@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:111111&height=120&section=header&text=ROOT%20ACCESS&fontColor=00FF41&fontSize=52&fontAlignY=55&desc=terminal%20%2F%2F%20tor%20%2F%2F%20cyber&descAlignY=80&descSize=16" />
+<img src="./logo.png" width="100%" alt="root_._access banner" />
 
 <br/>
 
