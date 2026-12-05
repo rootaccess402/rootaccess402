@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./logo.png" width="100%" alt="root_._access banner" />
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=700&color=00FF41&center=true&vCenter=true&width=780&lines=root%40tor%3A~%24+whoami;root_._access;access+granted+%2F%2F+welcome+to+the+dark+terminal;cyber+security+%7C+networking+%7C+linux+%7C+automation;trace+%3D+null+%7C+identity+%3D+encrypted" alt="terminal typing" />
 
 <br/>
 
