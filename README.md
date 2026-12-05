@@ -1,90 +1,147 @@
 <div align="center">
 
-```text
-██████╗  ██████╗  ██████╗ ████████╗      █████╗  ██████╗ ██████╗███████╗███████╗███████╗
-██╔══██╗██╔═══██╗██╔═══██╗╚══██╔══╝     ██╔══██╗██╔════╝██╔════╝██╔════╝██╔════╝██╔════╝
-██████╔╝██║   ██║██║   ██║   ██║        ███████║██║     ██║     █████╗  ███████╗███████╗
-██╔══██╗██║   ██║██║   ██║   ██║        ██╔══██║██║     ██║     ██╔══╝  ╚════██║╚════██║
-██║  ██║╚██████╔╝╚██████╔╝   ██║███████╗██║  ██║╚██████╗╚██████╗███████╗███████║███████║
-╚═╝  ╚═╝ ╚═════╝  ╚═════╝    ╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═════╝╚══════╝╚══════╝╚══════╝
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:111111&height=120&section=header&text=ROOT%20ACCESS&fontColor=00FF41&fontSize=52&fontAlignY=55&desc=terminal%20%2F%2F%20tor%20%2F%2F%20cyber&descAlignY=80&descSize=16" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=700&color=00FF41&center=true&vCenter=true&width=780&lines=root%40tor%3A~%24+whoami;root_._access;access+granted+%2F%2F+welcome+to+the+dark+terminal;cyber+security+%7C+networking+%7C+linux+%7C+automation;trace+%3D+null+%7C+identity+%3D+encrypted" alt="terminal typing" />
+
+<br/>
+
+<a href="https://t.me/rootaccessCH">
+  <img src="https://img.shields.io/badge/Telegram-rootaccessCH-0D1117?style=for-the-badge&logo=telegram&logoColor=00FF41&labelColor=0D1117&color=141B22" />
+</a>
+<a href="https://instagram.com/root_._access">
+  <img src="https://img.shields.io/badge/Instagram-root_._access-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F&labelColor=0D1117&color=141B22" />
+</a>
+<a href="https://github.com/rootaccess402">
+  <img src="https://img.shields.io/badge/GitHub-rootaccess402-0D1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0D1117&color=141B22" />
+</a>
+
+<br/>
+<br/>
+
+<img src="https://img.shields.io/badge/TOR-NETWORK-0D1117?style=flat-square&logo=torbrowser&logoColor=7D4698&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/STATUS-ENCRYPTED-0D1117?style=flat-square&logo=hackthebox&logoColor=00FF41&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/MODE-ROOT-0D1117?style=flat-square&logo=gnubash&logoColor=00FF41&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/TRACE-NULL-0D1117?style=flat-square&logo=cloudflare&logoColor=7D4698&labelColor=0D1117" />
+
+</div>
+
+---
+
+```console
+root@tor:~$ cat /etc/profile.conf
 ```
 
-# `root_._access`
+```ini
+[IDENTITY]
+name      = "root_._access"
+role      = "Cyber Security / Networking / Linux"
+channel   = "t.me/rootaccessCH"
+instagram = "@root_._access"
 
-**Cyber Security | Networking | Linux | Automation**
+[NETWORK]
+route     = "tor://encrypted"
+proxy     = "127.0.0.1:9050"
+status    = "anonymous"
+trace     = "disabled"
 
-[![Telegram Channel](https://img.shields.io/badge/Telegram-rootaccessCH-0A0A0A?style=for-the-badge&logo=telegram&logoColor=00FF9C)](https://t.me/rootaccessCH)
-[![GitHub](https://img.shields.io/badge/GitHub-rootaccess402-0A0A0A?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/rootaccess402)
-[![Status](https://img.shields.io/badge/Mode-Always%20Learning-0A0A0A?style=for-the-badge&logo=matrix&logoColor=00FF9C)](https://t.me/rootaccessCH)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=Root+Access+Granted...;Cyber+Security+%7C+Networking+%7C+Linux;Building+%7C+Breaking+%7C+Learning;Follow+the+channel%3A+t.me%2FrootaccessCH" alt="Typing SVG" />
-
-</div>
-
----
-
-## `> whoami`
-
-```bash
-name: root_._access
-focus: [Cyber Security, Networking, Linux, Automation]
-channel: https://t.me/rootaccessCH
-mindset: "Learn deeply. Build clean. Stay curious."
+[MINDSET]
+motto     = "Learn deeply. Build clean. Stay curious."
+mode      = "root"
 ```
 
-- Exploring security, networking, and system-level tooling.
-- Building useful tools, scripts, and practical projects.
-- Sharing notes and resources on Telegram.
-
----
-
-## `> stack --tools`
+```console
+root@tor:~$ ls -la ./skills/
+```
 
 <div align="center">
 
-### Languages & Scripting
-![Python](https://img.shields.io/badge/Python-0A0A0A?style=flat-square&logo=python&logoColor=00FF9C)
-![Bash](https://img.shields.io/badge/Bash-0A0A0A?style=flat-square&logo=gnubash&logoColor=00FF9C)
-![JavaScript](https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=00FF9C)
-![Go](https://img.shields.io/badge/Go-0A0A0A?style=flat-square&logo=go&logoColor=00FF9C)
+### `[ LANGUAGES / SCRIPTING ]`
 
-### OS & Environment
-![Linux](https://img.shields.io/badge/Linux-0A0A0A?style=flat-square&logo=linux&logoColor=00FF9C)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0A0A0A?style=flat-square&logo=kalilinux&logoColor=00FF9C)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-0A0A0A?style=flat-square&logo=ubuntu&logoColor=00FF9C)
-![Docker](https://img.shields.io/badge/Docker-0A0A0A?style=flat-square&logo=docker&logoColor=00FF9C)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF41)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF41)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00FF41)
+![Go](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00FF41)
 
-### Security & Network Tools
-![Nmap](https://img.shields.io/badge/Nmap-0A0A0A?style=flat-square&logo=hackthebox&logoColor=00FF9C)
-![Wireshark](https://img.shields.io/badge/Wireshark-0A0A0A?style=flat-square&logo=wireshark&logoColor=00FF9C)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-0A0A0A?style=flat-square&logo=portswigger&logoColor=00FF9C)
-![Metasploit](https://img.shields.io/badge/Metasploit-0A0A0A?style=flat-square&logo=metasploit&logoColor=00FF9C)
-![Git](https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=00FF9C)
-![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=flat-square&logo=github&logoColor=00FF9C)
+### `[ OS / ENVIRONMENT ]`
+
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0D1117?style=for-the-badge&logo=ubuntu&logoColor=00FF41)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00FF41)
+
+### `[ SECURITY / NETWORK TOOLS ]`
+
+![Tor](https://img.shields.io/badge/Tor-0D1117?style=for-the-badge&logo=torbrowser&logoColor=7D4698)
+![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=linux&logoColor=00FF41)
+![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF41)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=portswigger&logoColor=FF6633)
+![Metasploit](https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=00AEEF)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
+
+</div>
+
+```console
+root@tor:~$ ./connect.sh --social
+```
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://t.me/rootaccessCH">
+        <img src="https://cdn.simpleicons.org/telegram/00FF41" width="42" height="42" alt="Telegram" /><br/>
+        <sub><b>Telegram</b></sub><br/>
+        <sub>@rootaccessCH</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://instagram.com/root_._access">
+        <img src="https://cdn.simpleicons.org/instagram/E4405F" width="42" height="42" alt="Instagram" /><br/>
+        <sub><b>Instagram</b></sub><br/>
+        <sub>root_._access</sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/rootaccess402">
+        <img src="https://cdn.simpleicons.org/github/00FF41" width="42" height="42" alt="GitHub" /><br/>
+        <sub><b>GitHub</b></sub><br/>
+        <sub>rootaccess402</sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+```console
+root@tor:~$ neofetch --github
+```
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rootaccess402&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9&icon_color=7D4698&ring_color=00FF41" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rootaccess402&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=rootaccess402&hide_border=true&background=0D1117&ring=00FF41&fire=7D4698&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=8B949E&currStreakNum=00FF41&sideNums=C9D1D9" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## `> stats --github`
-
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rootaccess402&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=00FF9C&text_color=C9D1D9&icon_color=00FF9C&ring_color=00FF9C" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rootaccess402&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=00FF9C&text_color=C9D1D9" alt="Top Languages" />
+```console
+root@tor:~$ echo "connection secure // onion routed // see you in the shadows"
+connection secure // onion routed // see you in the shadows
+```
 
-<img src="https://streak-stats.demolab.com?user=rootaccess402&hide_border=true&background=0A0A0A&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub Streak" />
-
-</div>
-
----
-
-## `> contact --channel`
-
-<div align="center">
-
-**Telegram Channel:** [@rootaccessCH](https://t.me/rootaccessCH)
-
-`root_._access` • Root Access
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111111,100:0a0a0a&height=40&section=footer" />
 
 </div>
