@@ -84,7 +84,7 @@ Access granted. Welcome to the shadows.
 
 ## `> neofetch --github`
 
-<img width="100%" src="https://raw.githubusercontent.com/rootaccess402/rootaccess402/main/github-metrics.svg" alt="terminal metrics" />
+<img width="460" src="https://raw.githubusercontent.com/rootaccess402/rootaccess402/main/github-metrics.svg" alt="terminal metrics" />
 
 <br/>
 
